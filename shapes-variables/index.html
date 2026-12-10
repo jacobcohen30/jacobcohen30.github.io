@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shapes and Variables</title>
+</head>
+<body>
+    
+    <a href="/">Home</a>
+    <h1>Shapes and Variables</h1>
+    <h2>Setup</h2>
+<p>Before you start adding shapes and all that, there are a few thing you need to do first.
+     In order for you drawing to actually show up un screen, there has to be a canvas to draw on. Start by writing this code(if you're in p5.js it should already be there):</p>
+     <img src="145416.png" alt="setup code">
+<p>Function setup includes the code createCanvas(635,635). This creates a canvas that is 635 pixels tall and wide and that will contain all of the visual code in the future. Unlike a coordinate plane, the y values go from top to bottom.
+    Function draw holds all of the code that is going to be visually drawn, like shapes and other things. 
+    The background(0) code controls the greyscale factor that is the background color. 0 is black and 255 is white, so somethign like 220 would be a light gray color.</p>
+<h2>Basic Shapes and Colors</h2>
+<p>All shapes that you can draw in javascript have one thing in common: they all use numbers. Since we're building a maze game, we have to make the character first. We'll use the simplest shape, a rectangle. 
+    A rectangle uses four parameters: The x and y coordinates of the top left corner, the width, and the height, all in order. 
+    We'll draw it near the middle of the canvas and make the width and height the same. To add color, we can use the fill function which can be used in three ways:
+     By naming a built in color, giving three RGB values, or using the color picker by putting "#" inside of the parentheses which makes a gradient show up where you can pick your own color.
+      We'll go with the third option. I made mine a shade of blue, but you can make yours any color you want. If you don't want it to have a border, you can add noStroke() to get rid of it.</p>
+      <div class="bluesquare">
+      <img src="Screenshot 2026-12-08144646.png" alt="blue square">
+      <img src="145921.png" alt="character code">
+      </div>
+      <p>A maze needs to have walls. So by following this same pattern, we can draw lots of rectangles to create the maze:</p>
+      <div class="walls">
+      <img src="150220.png" alt="walls">
+      <img src="150159.png" alt="walls code">
+    </div>
+      <p>Since we aren't solving the maze, there needs to be an objective. We can draw coins in all corners that we'll make collectible later. 
+        To do this we can use the circle function, which uses three parameters: the x and y position of the center and the diameter, respectively.</p>
+        <div class="coins">
+            <img src="150710.png" alt="coins">
+            <img src="150733.png" alt="coins code">
+        </div>
+        <h2>Making it Interactive</h2>
+        <p>We've made all of the shapes, but how do we make the character move, reset at a wall, and collect the coins? 
+            To do this, or make anything change in your code in javascript, we need to create some variables.
+             A variable is a value that can be updated, and you can name it basically whatever you want. If we want our character to move, we need to make it's position change. 
+             To do this, we must replace its x and y coordinates with variables that can change. We can declare these outside of function draw.
+            The x and y positions of the rectangle will be stored in characterX and characterY. The width and height of the character will be characterSize, 
+            the diameter of the coins is coinSize, the "collected" variables will be used to make the coins disappear, and we need to make a lot of variables to store the rgb values of the coins so we can change them later. 
+            These variables will replace the parameters of our rectangle and circles that we have already drawn. Notice how their positions don't change because the variables store that same value.  </p>
+            <img src="151335.png" alt="variables">
+            <p>We've created the variables, but how do we make everything move? We need to make the values of the variables change if a certain condition is true, and to do this we'll use if statements. 
+                If statements have two parts: the conditions and the code. The conditions go in parentheses before the code, which goes in curly brackets. 
+                To make our character move, we'll make the conditions if the arrow keys are down and the code is that the x and y positions change based on which arrow key is down. Test to see if you character can move.</p>
+                <img src="151516.png" alt="character movement">
+                <p>Now that our character can move, it still can't collect the coins. To do this we'll use the fact that all objects are on the same plane. 
+                    So when the character and the coin have overlapping positions, this can be the condition of our if statement and the code will be the fill color changing to match the background color. 
+                    The shape doesn't "disappear," it just looks like it because it matches the background. Test to see if the coins disappear when the character touch them.</p>
+                    <div class="coin-code">
+                        <img src="151954.png" alt="coin physics code">
+                         <img src="152004.png" alt="coin physics code">
+                    </div>
+                    <p>There's just one problem: We can still go through the walls! To fix this, the condition of our if statements will be if the rectangle is overlapping with the walls. 
+                        This requires a lot of code because of how many rectangles there are.</p>
+                        <div class="walls-code">
+                        <img src="152929.png" alt="walls conditions">
+                        <img src="152939.png" alt="walls code">
+                    </div>
+                        <p>Congratulations! You have built a fully functional maze game using only a few simple ideas! 
+                            You have learned how to draw basic shapes, create variables, and use them to update values in your code. However, making this game was a lot of work, and you may be wondering if there is an easier way to do it. 
+                            There is! Check out the Functions, Loops, and Arrays tab to learn more.</p>
+                            <p>Test the game here:</p>
+                            
+
+    <script src="sketch.js"></script>
+</body>
+</html>

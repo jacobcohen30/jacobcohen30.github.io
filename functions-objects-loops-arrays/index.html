@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Functions, Objects, Loops, and Arrays</title>
+    <script src="https://cdn.jsdelivr.net/npm/p5@2/lib/p5.min.js"></script>
+</head>
+<body>
+    <a href="/">Home</a>
+    <h1>Functions, Objects, Loops, and Arrays</h1>
+    <p>By now, you should have built a simple maze game using only a few concepts. 
+        On this page, you are going to learn better, more efficient ways to code the same things.</p>
+<h1>Changing Our Code</h1>
+<p>By now you have read the title. So you're probably wondering what exactly functions, objects, loops, and arrays are. 
+    We're gonna replace parts of the existing code step by step and learn about what we're doing along the way.</p>
+    <p>The first part of the code, where we declared characterX, characterY, characterSize, and coinSize will stay the same. 
+        The first change is that we're gonna delete all the variables after that. That includes all of the collected and rgb variables. 
+        We're gonna replace this code with our first object and our first array. 
+        An object basically lets us store multiple values in one variable-like item, with the information being contained inside curly brackets and being separated by commas. 
+        Objects contain their own variables that can be called upon later.
+         An array lets us create one variable that stores a list of values, and in this case each value is an object, one for each of the four coins.
+         Items in an array are contained inside straight brackets and are separated by commas. The list starts at item zero and counts upward.
+        Our variable will be called coins and it will hold all of our information about the coins: the x and y positions, the fill values, and whether it has been collected or not.
+        The properties of the coins stayed the same, but they are now stored in a more organized way.
+    </p>
+<img src="6.34.28PM.png" alt ="coins object">
+    <script src="sketch.js"></script>
+    <p>Now we're gonna create our second array, which will hold all of the values used to draw the walls in the same way that coins does. </p>
+    <img src="6.39.33PM.png" alt="walls object">
+    <p>Now that we have stored the information about the coins and walls, we're gonna redraw them using loops. 
+        Inside function draw, put comments around all of the code inside except the background and code for the character, as these will stay the same. Add a comment mark by enclosing the code with /* and */. 
+        This makes it so you can read and copy-paste the code but it doesn't actually do anything.</p>
+</body>
+</html>

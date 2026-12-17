@@ -96,16 +96,16 @@ function draw() {
 
   fill("#5795e5");
   rect(characterX, characterY, characterSize, characterSize);
-  if (keyIsDown("w")) {
+  if (keyIsDown("w")||keyIsDown(UP_ARROW)) {
     characterY = characterY - 3;
   }
-  if (keyIsDown("s")) {
+  if (keyIsDown("s")||keyIsDown(DOWN_ARROW)) {
     characterY = characterY + 3;
   }
-  if (keyIsDown("d")) {
+  if (keyIsDown("d")||keyIsDown(RIGHT_ARROW)) {
     characterX = characterX + 3;
   }
-  if (keyIsDown("a")) {
+  if (keyIsDown("a")||keyIsDown(LEFT_ARROW)) {
     characterX = characterX - 3;
   }
 

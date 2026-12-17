@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Shapes and Variables</title>
     <script src="https://cdn.jsdelivr.net/npm/p5@2/lib/p5.min.js"></script>
+    <link rel="stylesheet" href="style.css">
   </head>
   <body>
     <a href="/">Home</a>
@@ -16,7 +17,7 @@
       there has to be a canvas to draw on. Start by writing this code(if you're
       in p5.js it should already be there):
     </p>
-    <img src="145416.png" alt="setup code" />
+    <img src="../images/Screenshot 2026-12-08 145416.png" alt="setup code">
     <p>
       Function setup includes the code createCanvas(635,635). This creates a
       canvas that is 635 pixels tall and wide and that will contain all of the
@@ -24,7 +25,7 @@
       top to bottom. Function draw holds all of the code that is going to be
       visually drawn, like shapes and other things. The background(0) code
       controls the greyscale factor that is the background color. 0 is black and
-      255 is white, so somethign like 220 would be a light gray color.
+      255 is white, so something like 220 would be a light gray color.
     </p>
     <h2>Basic Shapes and Colors</h2>
     <p>
@@ -42,16 +43,16 @@
       to have a border, you can add noStroke() to get rid of it.
     </p>
     <div class="bluesquare">
-      <img src="Screenshot 2026-12-08144646.png" alt="blue square" />
-      <img src="145921.png" alt="character code" />
+      <img src="../images/Screenshot 2026-12-08 144646.png" alt="blue square">
+      <img src="../images/Screenshot 2026-12-08 145921.png" alt="character code">
     </div>
     <p>
       A maze needs to have walls. So by following this same pattern, we can draw
       lots of rectangles to create the maze:
     </p>
     <div class="walls">
-      <img src="150220.png" alt="walls" />
-      <img src="150159.png" alt="walls code" />
+      <img src="../images/Screenshot 2026-12-08 150220.png" alt="walls">
+      <img src="../images/Screenshot 2026-12-08 150159.png" alt="walls code">
     </div>
     <p>
       Since we aren't solving the maze, there needs to be an objective. We can
@@ -60,8 +61,8 @@
       position of the center and the diameter, respectively.
     </p>
     <div class="coins">
-      <img src="150710.png" alt="coins" />
-      <img src="150733.png" alt="coins code" />
+      <img src="../images/Screenshot 2026-12-08 150710.png" alt="coins">
+<img src="../images/Screenshot 2026-12-08 150733.png" alt="coins code">
     </div>
     <h2>Making it Interactive</h2>
     <p>
@@ -81,7 +82,7 @@
       drawn. Notice how their positions don't change because the variables store
       that same value.
     </p>
-    <img src="151335.png" alt="variables" />
+    <img src="../images/Screenshot 2026-12-08 151335.png" alt="variables">
     <p>
       We've created the variables, but how do we make everything move? We need
       to make the values of the variables change if a certain condition is true,
@@ -92,20 +93,20 @@
       positions change based on which arrow key is down. Test to see if you
       character can move.
     </p>
-    <img src="151516.png" alt="character movement" />
+   <img src="../images/Screenshot 2026-12-08 151516.png" alt="character movement">
     <p>
       Now that our character can move, it still can't collect the coins. To do
       this we'll use the fact that all objects are on the same plane. So when
       the character and the coin have overlapping positions, this can be the
       condition of our if statement and the code will be the fill color changing
       to match the background color. The shape doesn't "disappear," it just
-      looks like it because it matches the background. To make teh game harder,
+      looks like it because it matches the background. To make the game harder,
       we can also make the character grow when it collects a coin. Test to see
       if the coins disappear and the character grows when it touches them.
     </p>
     <div class="coin-code">
-      <img src="151954.png" alt="coin physics code" />
-      <img src="152004.png" alt="coin physics code" />
+      <img src="../images/Screenshot 2026-12-08 151954.png" alt="coin physics code">
+<img src="../images/Screenshot 2026-12-08 152004.png" alt="coin physics code">
     </div>
     <p>
       There's just one problem: We can still go through the walls! To fix this,
@@ -114,8 +115,8 @@
       there are.
     </p>
     <div class="walls-code">
-      <img src="152929.png" alt="walls conditions" />
-      <img src="152939.png" alt="walls code" />
+      <img src="../images/Screenshot 2026-12-08 152929.png" alt="walls conditions">
+<img src="../images/Screenshot 2026-12-08 152939.png" alt="walls code">
     </div>
     <p>
       Congratulations! You have built a fully functional maze game using only a
@@ -125,7 +126,7 @@
       easier way to do it. There is! Check out the Functions, Loops, and Arrays
       tab to learn more.
     </p>
-    <p>Test the game here:</p>
+    <p>Test the game here(Use WASD so the page doesn't scroll):</p>
 
     <script src="sketch.js"></script>
   </body>

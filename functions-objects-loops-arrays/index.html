@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Functions, Objects, Loops, and Arrays</title>
     <script src="https://cdn.jsdelivr.net/npm/p5@2/lib/p5.min.js"></script>
+    <link rel="stylesheet" href="../style.css">
   </head>
   <body>
     <a href="/">Home</a>
@@ -40,13 +41,13 @@
       way. To simplify, the fill value has changed to "yellow" instead of three
       rgb values.
     </p>
-    <img src="6.34.112752.png" alt="coins object" />
-    <script src="sketch.js"></script>
+    <img src="../images/Screenshot 2026-12-14 112752.png" alt="coins object">
+
     <p>
       Now we're gonna create our second array, which will hold all of the values
       used to draw the walls in the same way that coins does.
     </p>
-    <img src="112835.png" alt="walls object" />
+    <img src="../images/Screenshot 2026-12-14 112835.png" alt="walls object">
     <p>
       Before we start coding inside function draw, we're gonna make a couple
       functions of our own. A javascript function runs code when activated.
@@ -60,17 +61,18 @@
       will be run, which is a circle, for the coins, and a rectangle, for the
       walls.
     </p>
-    <img src="113706.png" alt="custom functions" />
+    <img src="../images/Screenshot 2026-12-14 113706.png" alt="custom functions">
     <p>
       Now that we have stored the information about the coins and walls, we're
       gonna redraw them using loops. Inside function draw, put comments around
       all of the code inside except the background and code for the character,
       as these will stay the same. Add a comment by enclosing the code with /*
       and */. This makes it so you can read and copy-paste the code but it
-      doesn't actually do anything. The comments are temporary so you can transfer 
-      some of the numbers from the original code to the new code before deleting them.
+      doesn't actually do anything. The comments are temporary so you can
+      transfer some of the numbers from the original code to the new code before
+      deleting them.
     </p>
-    <img src="113027.png" alt="comments" />
+    <img src="../images/Screenshot 2026-12-14 113027.png" alt="comments">
     <p>
       We'll start by using a loop to draw the coins. A loop uses a variable,
       usually i, to decide how many times the code inside will be run. Loops are
@@ -103,26 +105,51 @@
       coins. In summary, it runs four times, draws four coins, and changes the
       values inside the coins array based on if touchingCoin is true.
     </p>
-    <img src="115939.png" alt="coins loop">
-    <p>Now let's use another loop to draw the walls. The stuff in the parentheses 
-      will stay the same, and inside the curly brackets we will call on our function 
-      drawWall. The four values that the function calls for will be the x, y, w, and h 
-      values stored inside of our variable walls. Since i counts up to sixteen, the loop 
-      runs sixteen times, draing sixteen rectangles using the values in the array. We 
-      won't put the code for the character "death" inside of the loop, that will come later.
+    <img src="../images/Screenshot 2026-12-14 115939.png" alt="coins loop">
+    <p>
+      Now let's use another loop to draw the walls. The stuff in the parentheses
+      will stay the same, and inside the curly brackets we will call on our
+      function drawWall. The four values that the function calls for will be the
+      x, y, w, and h values stored inside of our variable walls. Since i counts
+      up to sixteen, the loop runs sixteen times, draing sixteen rectangles
+      using the values in the array. We won't put the code for the character
+      "death" inside of the loop, that will come later.
     </p>
-      <img src = "4.14.42PM.png" alt = "walls loop">
-      <p>Leave the code for the character as it is and now comes the fun part. The bulk of 
-        the original code was in the code for the character resetting when it touched a wall.
-      This took up over 30 lines of code and required a lot of text, but using our new skills, 
-      there is a much more efficient way to do it. Start by declaring a new variable inside function 
-      draw: hitWall. Similar to touchingCoin, it will be equal to four things, being the character 
-      going off-canvas in any direction. If the character is not touching a border, hitWall is false. 
-      But we can add an if statement that says if hitWall is true, the character will reset and so will 
-      the coins. To make the coins reappeara, remember that all we did was change the fill color 
-      using a loop. Now, we can do the same thing and change it back to yellow using a loop.</p>
-      <img src="4.32.53PM.png" alt="hitWall">
-
+    <img src="../images/Screenshot 2026-12-14 at 4.14.42 PM.png" alt="walls loop">
+    <p>
+      Leave the code for the character as it is and now comes the fun part. The
+      bulk of the original code was in the code for the character resetting when
+      it touched a wall. This took up over 30 lines of code and required a lot
+      of text, but using our new skills, there is a much more efficient way to
+      do it. Start by declaring a new variable inside function draw: hitWall.
+      Similar to touchingCoin, it will be equal to four things, being the
+      character going off-canvas in any direction. If the character is not
+      touching a border, hitWall is false. But we can add an if statement that
+      says if hitWall is true, the character will reset and so will the coins.
+      To make the coins reappear, remember that all we did was change the fill
+      color using a loop. Now, we can do the same thing and change it back to
+      yellow.
+    </p>
+    <img src="../images/Screenshot 2026-12-14 at 4.32.53 PM.png" alt="hitWall">
+    <p>
+      We have replaced all of the old code, so you can delete all of the
+      comments you made earlier. We're gonna add one more thing, a winning
+      screen. To do this, we can use an if statement that draws a rectangle over
+      the entire screen, text "You Win!", and four coins using a loop. The text
+      element uses three parameters: The text you want to write, in quotes, and
+      the x and y coordinates of the top left, similar to a rectangle. We can
+      use textSize to make the font bigger.
+    </p>
+    <img src="../images/Screenshot 2026-12-16 at 7.23.40 PM.png" alt="winning screen code">
+    <img src="../images/Screenshot 2026-12-16 at 7.24.19 PM.png" alt="winning screen">
+    <p>
+      Congratulations on finishing this course! I hope you learned something and
+      that the instructions were clear. This course only covers a few things you
+      can do with javascript, but if you want t olearn more, there are lots of
+      helpful Youtube videos that you should check out. Thanks for visiting my
+      website!
+    </p>
+    <p>Test the new code here:</p>
+    <script src="sketch.js"></script>
   </body>
 </html>
-

@@ -91,13 +91,13 @@ function draw() {
     characterY <= 0;
 
   for (let i = 0; i < walls.length && hitWall == false; i++) {
-    let wall = walls[i];
+    
 
     if (
-      characterX + characterSize >= wall.x &&
-      characterX <= wall.x + wall.w &&
-      characterY + characterSize >= wall.y &&
-      characterY <= wall.y + wall.h
+      characterX + characterSize >= walls[i].x &&
+      characterX <= walls[i].x + walls[i].w &&
+      characterY + characterSize >= walls[i].y &&
+      characterY <= walls[i].y + walls[i].h
     ) {
       hitWall = true;
     }

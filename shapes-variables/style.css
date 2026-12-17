@@ -1,0 +1,64 @@
+
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px;
+  font-family:verdana;
+    color:rgb(7, 7, 52);
+    background-color:lightblue;
+  text-align: center;
+}
+
+p {
+  max-width: 1000px;
+  margin: 16px auto;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+p,
+body > a,
+body > img {
+  display: block;
+}
+
+body > a,
+body > img {
+  margin: 16px auto;
+}
+
+.bluesquare,
+.walls,
+.coins,
+.coin-code,
+.walls-code {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 16px;
+  margin: 16px auto;
+}
+
+.bluesquare img,
+.walls img,
+.coins img,
+.coin-code img,
+.walls-code img {
+  max-width: 48%;
+  height: auto;
+  object-fit: contain;
+}
+
+body > img {
+  max-width: min(100%, 600px);
+  height: auto;
+}
+a{
+    color:rgb(7,7,52)
+}
